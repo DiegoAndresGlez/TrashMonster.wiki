@@ -4,7 +4,7 @@
 Trash Monster es un juego interactivo, colaborativo, y educativo para niños. Con el objetivo de que se diviertan y al mismo tiempo aprendan que recoger la basura es un acto responsable que nos lleva a cuidar al planeta.
 
 ### ¿Qué tengo que hacer?
-El juego está enfocado en recoger la mayor cantidad de botellas de plástico plagadas por el monstruo de basura. Mientras haces esta tarea, debes prestar atención a tu vida por lo que tendrás que esquivar al monstruo para seguir adelante.
+El juego está enfocado en recoger la mayor cantidad de botellas de plástico plagadas por el monstruo de basura. Mientras haces esta tarea, debes prestar atención a tu vida ya que tendrás que esquivar al monstruo para seguir adelante.
 
 ![](https://i.imgur.com/9gQU7Vd.gif)
 
