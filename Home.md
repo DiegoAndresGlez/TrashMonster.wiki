@@ -15,3 +15,7 @@ A partir del contador de basura 50. Obtienes 2x de velocidad, pero también el m
 Si fuiste derrotado, intenta de nuevo, y vence tu record!
 
 ![](https://i.imgur.com/Q1CVanc.gif)
+
+
+_* Trash Monster fue probado solamente para Windows 10 y 11_
+
