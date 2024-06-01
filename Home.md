@@ -12,6 +12,6 @@ If you lose, you can try again, and overcome your record!
 
 ![](https://i.imgur.com/Q1CVanc.gif)
 
-_* Trash Monster was made for Windows 10 y 11. _
-_* This was my first time working with an OOP language. _
+* Trash Monster was made for Windows 10 y 11.
+* This was my first time working with an OOP language.
 
